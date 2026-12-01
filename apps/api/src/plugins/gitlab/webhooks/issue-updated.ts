@@ -36,6 +36,7 @@ import type {
   GitlabWebhookProject,
 } from "../utils/payload";
 import { labelColor, labelTitles } from "../utils/payload";
+import { importGitlabLabels } from "../utils/label-catalog";
 import { isSystemLabelName } from "../utils/system-labels";
 import { baseUrlFromProjectWebUrl } from "../utils/webhook-project";
 
@@ -370,6 +371,16 @@ export async function handleGitlabIssueUpdated(
           }
         },
       );
+      if (touchedLabels && integration.project?.workspaceId) {
+        await importGitlabLabels(
+          {
+            id: integration.id,
+            projectId: integration.projectId,
+            workspaceId: integration.project.workspaceId,
+          },
+          nonSystemLabels(currentLabels),
+        );
+      }
     } catch (error) {
       // A rejected assignment must not acknowledge the webhook as successful.
       if (isPendingLabelDeletionError(error)) throw error;

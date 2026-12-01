@@ -41,6 +41,13 @@ const mocks = vi.hoisted(() => {
   };
 });
 
+vi.mock(
+  "../../../../../apps/api/src/plugins/gitlab/utils/label-catalog",
+  () => ({
+    importGitlabLabels: async () => 0,
+  }),
+);
+
 vi.mock("../../../../../apps/api/src/plugins/sync/eligibility", () => ({
   canSyncTask: async () => true,
 }));

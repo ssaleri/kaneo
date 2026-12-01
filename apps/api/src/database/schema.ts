@@ -8,6 +8,7 @@ import {
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   text,
   timestamp,
   unique,
@@ -1369,6 +1370,25 @@ export const tangledIntegrationStateTable = pgTable(
     scanOffset: integer("scan_offset").default(0).notNull(),
     staleLinkCursor: text("stale_link_cursor"),
   },
+);
+
+// Provider labels already imported into the workspace label list. A label is
+// imported once, so deleting it in Kaneo does not bring it back.
+export const integrationLabelImportTable = pgTable(
+  "integration_label_import",
+  {
+    integrationId: text("integration_id")
+      .notNull()
+      .references(() => integrationTable.id, {
+        onDelete: "cascade",
+        onUpdate: "cascade",
+      }),
+    name: text("name").notNull(),
+    createdAt: timestamp("created_at", { mode: "date" })
+      .default(utcNow)
+      .notNull(),
+  },
+  (table) => [primaryKey({ columns: [table.integrationId, table.name] })],
 );
 
 export const githubImportTable = pgTable("github_import", {

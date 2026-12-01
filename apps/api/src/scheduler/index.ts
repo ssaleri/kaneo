@@ -9,6 +9,7 @@ import { checkProjectWebhookReminders } from "./project-webhook-reminders";
 import { reconcileWorkspaceSeats } from "./seat-reconciliation";
 import { checkTrialReminders } from "./trial-reminders";
 import { reconcileTangledRepositories } from "./tangled-branch-reconciliation";
+import { importAllGitlabLabels } from "../plugins/gitlab/utils/label-catalog";
 
 const jobs: Cron[] = [];
 
@@ -78,6 +79,15 @@ export function initializeScheduler(): void {
       "*/5 * * * *",
       { protect: true },
       withCheckIn("storage-cleanup", retryStorageCleanup),
+    ),
+  );
+  // GitLab sends no webhook when a label is created, so new project labels
+  // reach the workspace label list on this schedule.
+  jobs.push(
+    new Cron(
+      "*/10 * * * *",
+      { protect: true },
+      withCheckIn("gitlab-label-import", importAllGitlabLabels),
     ),
   );
   jobs.push(

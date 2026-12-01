@@ -36,7 +36,8 @@ import type {
   GitlabWebhookProject,
   GitlabWebhookUser,
 } from "../utils/payload";
-import { labelTitles } from "../utils/payload";
+import { importGitlabLabels } from "../utils/label-catalog";
+import { labelColor, labelTitles } from "../utils/payload";
 import { resolveTargetStatus } from "../utils/resolve-column";
 import { withSyncedNoteId } from "../utils/synced-notes";
 import { baseUrlFromProjectWebUrl } from "../utils/webhook-project";
@@ -213,6 +214,19 @@ export async function handleGitlabIssueOpened(
     } = result;
 
     if (milestone) await publishResolvedMilestone(milestone, integration.id);
+    await importGitlabLabels(
+      {
+        id: integration.id,
+        projectId,
+        workspaceId: integration.project.workspaceId,
+      },
+      (payload.labels ?? []).map((label) => ({
+        name: label.title ?? "",
+        color: labelColor(label),
+      })),
+    ).catch((error) =>
+      console.error("Failed to import GitLab issue labels", error),
+    );
 
     await publishEvent("task.created", {
       workspaceId: integration.project?.workspaceId,
