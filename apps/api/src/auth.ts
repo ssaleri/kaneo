@@ -639,6 +639,14 @@ export const auth = betterAuth({
             ownerId: user.id,
           });
         },
+        afterUpdateOrganization: async ({ organization }) => {
+          if (!organization) return;
+          publishEvent("workspace.updated", {
+            workspaceId: organization.id,
+            name: organization.name,
+            slug: organization.slug,
+          });
+        },
         beforeCreateInvitation: async ({ invitation }) => {
           const role =
             normalizeInvitationRole(invitation.role) ?? invitation.role;

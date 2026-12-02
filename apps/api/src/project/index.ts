@@ -452,6 +452,12 @@ const project = apiRouter<BaseVariables & { workspaceId: string }>()
       slug,
       c.get("userId"),
     );
+    await publishEvent("project.created", {
+      projectId: newProject?.id,
+      workspaceId,
+      name: newProject?.name,
+      slug: newProject?.slug,
+    });
     return c.json(toPublicProject(newProject), 200);
   })
   .openapi(getProjectRoute, async (c) => {
@@ -552,6 +558,12 @@ const project = apiRouter<BaseVariables & { workspaceId: string }>()
       includeSubtasks,
     );
     await publishEvent("project.updated", { projectId: id });
+    await publishEvent("project.renamed", {
+      projectId: id,
+      workspaceId,
+      name: updatedProject?.name,
+      slug: updatedProject?.slug,
+    });
     return c.json(toPublicProject(updatedProject), 200);
   })
   .openapi(deleteProjectRoute, async (c) => {

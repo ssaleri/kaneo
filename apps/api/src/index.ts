@@ -38,6 +38,7 @@ import {
   stopPluginJobs,
 } from "./plugin-host";
 import { initializePlugins } from "./plugins";
+import { startStrutturaWebhook } from "./struttura-webhook";
 import { migrateGitHubIntegration } from "./plugins/github/migration";
 import { initializeScheduler, shutdownScheduler } from "./scheduler";
 import { apiKeyRejection } from "./utils/api-key-rejection";
@@ -434,6 +435,7 @@ export async function runStartupTasks() {
   initializePlugins();
   await loadConfiguredPlugins();
   startPluginEventBridge();
+  startStrutturaWebhook();
   initializeScheduler();
   await initializeWebSocketAdapter();
 }
