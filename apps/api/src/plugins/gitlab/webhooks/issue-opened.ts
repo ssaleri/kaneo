@@ -129,6 +129,24 @@ export async function handleGitlabIssueOpened(
         await findExternalLink(integration.id, "issue", String(issue.iid), tx)
       )
         return null;
+      // vintage-radio-server fork: an issue that Kaneo itself just created
+      // carries "<sub>Task: <id></sub>". Its webhook can arrive before Kaneo
+      // stores the link; importing it then would duplicate the task.
+      const ownTaskId = issue.description?.match(
+        /<sub>Task: ([A-Za-z0-9_-]+)<\/sub>\s*$/,
+      )?.[1];
+      if (ownTaskId) {
+        const [ownTask] = await tx
+          .select({ id: taskTable.id })
+          .from(taskTable)
+          .where(
+            and(
+              eq(taskTable.id, ownTaskId),
+              eq(taskTable.projectId, projectId),
+            ),
+          );
+        if (ownTask) return null;
+      }
       const resolvedStatus = await resolveTargetStatus(
         projectId,
         closed ? "issue_closed" : "issue_opened",
