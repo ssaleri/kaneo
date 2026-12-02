@@ -1,7 +1,8 @@
 import { subscribeToEvent } from "../events";
 
 // Structure webhook (vintage-radio-server fork): tells an outside service when
-// a workspace or a project is created, renamed or moved, so it can mirror the
+// a workspace or a project is created, renamed, moved, archived,
+// unarchived or deleted, so it can mirror the
 // change elsewhere (GitLab groups and projects). Off unless both variables are
 // set. The secret goes in the X-Kaneo-Struttura header.
 const EVENTS = [
@@ -10,6 +11,9 @@ const EVENTS = [
   "project.created",
   "project.renamed",
   "project.moved",
+  "project.archived",
+  "project.unarchived",
+  "project.deleted",
 ];
 
 export function startStrutturaWebhook(): void {

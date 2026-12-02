@@ -1,9 +1,9 @@
-import { eq } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import { HTTPException } from "hono/http-exception";
 import { requireWorkspaceEntitlement } from "../billing/controllers/require-entitlement";
 import { requireEntitlement } from "../billing/require-entitlement-middleware";
 import db from "../database";
-import { projectTable } from "../database/schema";
+import { integrationTable, projectTable } from "../database/schema";
 import { publishEvent } from "../events";
 import {
   apiRouter,
@@ -569,19 +569,44 @@ const project = apiRouter<BaseVariables & { workspaceId: string }>()
   .openapi(deleteProjectRoute, async (c) => {
     const { id } = c.req.valid("param");
     const workspaceId = c.get("workspaceId");
+    // The GitLab link is deleted with the project: read its path first.
+    const [gitlab] = await db
+      .select({ config: integrationTable.config })
+      .from(integrationTable)
+      .where(
+        and(
+          eq(integrationTable.projectId, id),
+          eq(integrationTable.type, "gitlab"),
+        ),
+      );
+    let gitlabProjectPath: string | undefined;
+    try {
+      gitlabProjectPath = gitlab
+        ? (JSON.parse(gitlab.config) as { projectPath?: string }).projectPath
+        : undefined;
+    } catch {
+      gitlabProjectPath = undefined;
+    }
     const deletedProject = await deleteProjectCtrl(id, workspaceId);
+    await publishEvent("project.deleted", {
+      projectId: id,
+      workspaceId,
+      gitlabProjectPath,
+    });
     return c.json(toPublicProject(deletedProject), 200);
   })
   .openapi(archiveProjectRoute, async (c) => {
     const { id } = c.req.valid("param");
     const workspaceId = c.get("workspaceId");
     const archivedProject = await archiveProjectCtrl(id, workspaceId);
+    await publishEvent("project.archived", { projectId: id, workspaceId });
     return c.json(toPublicProject(archivedProject), 200);
   })
   .openapi(unarchiveProjectRoute, async (c) => {
     const { id } = c.req.valid("param");
     const workspaceId = c.get("workspaceId");
     const unarchivedProject = await unarchiveProjectCtrl(id, workspaceId);
+    await publishEvent("project.unarchived", { projectId: id, workspaceId });
     return c.json(toPublicProject(unarchivedProject), 200);
   })
   .openapi(uploadProjectBackgroundRoute, async (c) => {
