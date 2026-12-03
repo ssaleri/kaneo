@@ -153,7 +153,9 @@
 					"orchid": "Orquídea",
 					"sky": "Cielo"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Definir",
+				"timeEstimate": "Estimación de tiempo"
 			}
 		},
 		"plugins": {
@@ -656,7 +658,9 @@
 			"priority": "Prioridad",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Muestra la imagen que un proyecto pone detrás de su tablero.",
-			"advancedTitle": "Avanzado"
+			"advancedTitle": "Avanzado",
+			"timeEstimates": "Estimaciones de tiempo",
+			"timeEstimatesDescription": "Mostrar estimaciones de tiempo en las tareas"
 		},
 		"managedProfile": {
 			"note": "Gestionado por tu organización.",
@@ -1007,7 +1011,8 @@
 				"taskDueDateChanged": "Cambio de fecha de vencimiento",
 				"taskAssigneeChanged": "Cambio de asignado",
 				"taskUnassigned": "Tarea desasignada",
-				"dueDateReminder": "Recordatorio de fecha de vencimiento"
+				"dueDateReminder": "Recordatorio de fecha de vencimiento",
+				"taskTimeEstimateChanged": "Cambio de estimación de tiempo"
 			},
 			"connect": "Conectar al webhook",
 			"reminderLeadTimeLabel": "Horas antes del vencimiento de una tarea",
@@ -3397,7 +3402,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "comentado en {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "ha cambiado la estimación de tiempo de {{from}} a {{to}}",
+		"clearedTimeEstimate": "eliminada la estimación de tiempo",
+		"setTimeEstimate": "ha configurado la estimación de tiempo a {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3615,7 +3623,9 @@
 			"startDate": "Fecha de inicio",
 			"noDate": "Sin fecha",
 			"dates": "Fechas",
-			"project": "Proyecto"
+			"project": "Proyecto",
+			"noEstimate": "Sin estimación",
+			"timeEstimate": "Estimación de tiempo"
 		},
 		"popover": {
 			"assignee": {
@@ -3691,6 +3701,14 @@
 					"sky": "Cielo"
 				},
 				"editLabels": "Editar etiquetas"
+			},
+			"timeEstimate": {
+				"invalid": "Usa un formato como 2h 30m, 90m o 1.5h.",
+				"placeholder": "p. ej. 2h 30m",
+				"save": "Guardar",
+				"title": "Estimación de tiempo",
+				"updateError": "Error al actualizar la estimación de tiempo de la tarea",
+				"updateSuccess": "Estimación de tiempo de la tarea actualizada correctamente"
 			}
 		},
 		"backlog": {
@@ -3892,7 +3910,9 @@
 			"priorityPlaceholder": "Establecer prioridad…",
 			"assigneePlaceholder": "Asignar a…",
 			"labelPlaceholder": "Añadir etiqueta…",
-			"columnPlaceholder": "Mover a la columna…"
+			"columnPlaceholder": "Mover a la columna…",
+			"setTimeEstimate": "Definir estimación de tiempo",
+			"updateTimeEstimateError": "Error al actualizar la estimación de tiempo"
 		},
 		"move": {
 			"title": "Mover tarea",
@@ -4054,6 +4074,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Estimación de tiempo"
 		}
 	},
 	"invitations": {

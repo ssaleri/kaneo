@@ -153,7 +153,9 @@
 					"orchid": "Orchidea",
 					"sky": "Cielo"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Imposta",
+				"timeEstimate": "Stima del tempo"
 			}
 		},
 		"plugins": {
@@ -781,7 +783,9 @@
 			"priority": "Priorità",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Mostra l'immagine che un progetto imposta dietro la sua board.",
-			"advancedTitle": "Avanzate"
+			"advancedTitle": "Avanzate",
+			"timeEstimates": "Stime del tempo",
+			"timeEstimatesDescription": "Mostra le stime del tempo sulle attività"
 		},
 		"managedProfile": {
 			"note": "Gestito dalla tua organizzazione.",
@@ -1413,7 +1417,8 @@
 				"taskDueDateChanged": "Data scadenza cambiata",
 				"taskAssigneeChanged": "Assegnatario cambiato",
 				"taskUnassigned": "Attività non assegnata",
-				"dueDateReminder": "Promemoria scadenza"
+				"dueDateReminder": "Promemoria scadenza",
+				"taskTimeEstimateChanged": "Stima del tempo cambiata"
 			},
 			"reminderLeadTimeLabel": "Ore prima della scadenza di un'attività",
 			"connect": "Connetti webhook",
@@ -3397,7 +3402,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "ha commentato su {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "ha cambiato la stima del tempo da {{from}} a {{to}}",
+		"clearedTimeEstimate": "ha rimosso la stima del tempo",
+		"setTimeEstimate": "ha impostato la stima del tempo a {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3615,7 +3623,9 @@
 			"startDate": "Data inizio",
 			"noDate": "Nessuna data",
 			"dates": "Date",
-			"project": "Progetto"
+			"project": "Progetto",
+			"noEstimate": "Nessuna stima",
+			"timeEstimate": "Stima del tempo"
 		},
 		"move": {
 			"title": "Sposta attività",
@@ -3702,6 +3712,14 @@
 					"years_one": "anno",
 					"years_other": "anni"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Usa un formato come 2h 30m, 90m o 1.5h.",
+				"placeholder": "es. 2h 30m",
+				"save": "Salva",
+				"title": "Stima del tempo",
+				"updateError": "Aggiornamento della stima del tempo dell'attività fallito",
+				"updateSuccess": "Stima del tempo dell'attività aggiornata con successo"
 			}
 		},
 		"backlog": {
@@ -3888,7 +3906,9 @@
 			"priorityPlaceholder": "Imposta priorità…",
 			"assigneePlaceholder": "Assegna a…",
 			"labelPlaceholder": "Aggiungi etichetta…",
-			"columnPlaceholder": "Sposta nella colonna…"
+			"columnPlaceholder": "Sposta nella colonna…",
+			"setTimeEstimate": "Imposta stima del tempo",
+			"updateTimeEstimateError": "Aggiornamento della stima del tempo fallito"
 		},
 		"editor": {
 			"table": {
@@ -4054,6 +4074,9 @@
 			"closed": "Chiusa",
 			"updateError": "Impossibile aggiornare la milestone dell'attività",
 			"createError": "Impossibile creare la milestone"
+		},
+		"timeEstimate": {
+			"label": "Stima del tempo"
 		}
 	},
 	"invitations": {

@@ -153,7 +153,9 @@
 					"orchid": "Orxideya rəngi",
 					"sky": "Səma mavisi"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Təyin et",
+				"timeEstimate": "Vaxt təxmini"
 			}
 		},
 		"plugins": {
@@ -773,7 +775,9 @@
 			"priority": "Prioritet",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Layihənin öz lövhəsi üçün təyin etdiyi arxa fon şəklini göstər.",
-			"advancedTitle": "Qabaqcıl"
+			"advancedTitle": "Qabaqcıl",
+			"timeEstimates": "Vaxt təxminləri",
+			"timeEstimatesDescription": "Tapşırıqlarda vaxt təxminlərini göstər"
 		},
 		"managedProfile": {
 			"note": "Təşkilatınız tərəfindən idarə olunur.",
@@ -1422,7 +1426,8 @@
 				"taskDueDateChanged": "Son tarix dəyişdi",
 				"taskAssigneeChanged": "İcraçı dəyişdi",
 				"taskUnassigned": "Tapşırığın icraçısı çıxarıldı",
-				"dueDateReminder": "Son tarix xatırlatması"
+				"dueDateReminder": "Son tarix xatırlatması",
+				"taskTimeEstimateChanged": "Vaxt təxmini dəyişdi"
 			},
 			"reminderLeadTimeLabel": "Son tarixdən neçə saat əvvəl",
 			"connect": "Webhook-a qoşul",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "{{forge}}-da şərh yazdı"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "Vaxt təxminini {{from}}-dən {{to}}-yə dəyişdi",
+		"clearedTimeEstimate": "Vaxt təxminini təmizlədi",
+		"setTimeEstimate": "Vaxt təxminini {{estimate}} olaraq təyin etdi"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Başlama tarixi",
 			"noDate": "Tarix yoxdur",
 			"dates": "Tarixlər",
-			"project": "Layihə"
+			"project": "Layihə",
+			"noEstimate": "Təxmin yoxdur",
+			"timeEstimate": "Vaxt təxmini"
 		},
 		"move": {
 			"title": "Tapşırığı köçür",
@@ -3644,6 +3654,14 @@
 					"years_one": "ildən bir",
 					"years_other": "ildən bir"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "2h 30m, 90m və ya 1.5h kimi formatdan istifadə edin.",
+				"placeholder": "məs. 2h 30m",
+				"save": "Yadda saxla",
+				"title": "Vaxt təxmini",
+				"updateError": "Tapşırığın vaxt təxminini yeniləmək alınmadı",
+				"updateSuccess": "Tapşırığın vaxt təxmini uğurla yeniləndi"
 			}
 		},
 		"backlog": {
@@ -3838,7 +3856,9 @@
 			"priorityPlaceholder": "Prioriteti təyin et…",
 			"assigneePlaceholder": "Təyin et…",
 			"labelPlaceholder": "Etiket əlavə et…",
-			"columnPlaceholder": "Sütuna köçür…"
+			"columnPlaceholder": "Sütuna köçür…",
+			"setTimeEstimate": "Vaxt təxmini təyin et",
+			"updateTimeEstimateError": "Vaxt təxminini yeniləmək alınmadı"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Vaxt təxmini"
 		}
 	},
 	"invitations": {

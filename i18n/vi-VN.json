@@ -153,7 +153,9 @@
 					"orchid": "Tím phong lan",
 					"sky": "Xanh da trời"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Đặt",
+				"timeEstimate": "Ước tính thời gian"
 			}
 		},
 		"plugins": {
@@ -765,7 +767,9 @@
 			"priority": "Mức ưu tiên",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Hiển thị hình ảnh mà dự án đặt làm nền bảng.",
-			"advancedTitle": "Nâng cao"
+			"advancedTitle": "Nâng cao",
+			"timeEstimates": "Ước tính thời gian",
+			"timeEstimatesDescription": "Hiển thị ước tính thời gian trên các nhiệm vụ"
 		},
 		"managedProfile": {
 			"note": "Được quản lý bởi tổ chức của bạn.",
@@ -1395,7 +1399,8 @@
 				"taskDueDateChanged": "Thay đổi ngày đến hạn",
 				"taskAssigneeChanged": "Thay đổi người được giao",
 				"taskUnassigned": "Hủy giao công việc",
-				"dueDateReminder": "Nhắc nhở ngày đến hạn"
+				"dueDateReminder": "Nhắc nhở ngày đến hạn",
+				"taskTimeEstimateChanged": "Thay đổi ước tính thời gian"
 			},
 			"reminderLeadTimeLabel": "Số giờ trước khi công việc đến hạn",
 			"connect": "Kết nối webhook",
@@ -3289,7 +3294,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "đã bình luận trên {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "đã thay đổi ước tính thời gian từ {{from}} sang {{to}}",
+		"clearedTimeEstimate": "đã xóa ước tính thời gian",
+		"setTimeEstimate": "đã đặt ước tính thời gian thành {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3507,7 +3515,9 @@
 			"startDate": "Ngày bắt đầu",
 			"noDate": "Không có ngày",
 			"dates": "Ngày",
-			"project": "Dự án"
+			"project": "Dự án",
+			"noEstimate": "Không có ước tính",
+			"timeEstimate": "Ước tính thời gian"
 		},
 		"move": {
 			"title": "Di chuyển công việc",
@@ -3586,6 +3596,14 @@
 					"weeks_other": "tuần",
 					"years_other": "năm"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Dùng định dạng như 2h 30m, 90m hoặc 1.5h.",
+				"placeholder": "vd. 2h 30m",
+				"save": "Lưu",
+				"title": "Ước tính thời gian",
+				"updateError": "Không thể cập nhật ước tính thời gian của nhiệm vụ",
+				"updateSuccess": "Đã cập nhật ước tính thời gian của nhiệm vụ"
 			}
 		},
 		"backlog": {
@@ -3766,7 +3784,9 @@
 			"priorityPlaceholder": "Đặt mức ưu tiên…",
 			"assigneePlaceholder": "Giao cho…",
 			"labelPlaceholder": "Thêm nhãn…",
-			"columnPlaceholder": "Chuyển sang cột…"
+			"columnPlaceholder": "Chuyển sang cột…",
+			"setTimeEstimate": "Đặt ước tính thời gian",
+			"updateTimeEstimateError": "Không thể cập nhật ước tính thời gian"
 		},
 		"editor": {
 			"table": {
@@ -3910,6 +3930,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Ước tính thời gian"
 		}
 	},
 	"invitations": {

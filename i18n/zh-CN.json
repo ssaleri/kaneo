@@ -153,7 +153,9 @@
 					"orchid": "兰花紫",
 					"sky": "天空蓝"
 				},
-				"statusLoadError": "项目状态加载失败。"
+				"statusLoadError": "项目状态加载失败。",
+				"setTimeEstimate": "设置",
+				"timeEstimate": "时间估算"
 			}
 		},
 		"plugins": {
@@ -765,7 +767,9 @@
 			"priority": "优先级",
 			"projectBackgrounds": "项目背景",
 			"projectBackgroundsDescription": "显示项目为看板设置的背景图片。",
-			"advancedTitle": "高级"
+			"advancedTitle": "高级",
+			"timeEstimates": "时间估算",
+			"timeEstimatesDescription": "在任务上显示时间估算"
 		},
 		"managedProfile": {
 			"note": "由你的组织管理。",
@@ -1413,7 +1417,8 @@
 				"taskDueDateChanged": "截止日期已变更",
 				"taskAssigneeChanged": "负责人已变更",
 				"taskUnassigned": "任务已取消指派",
-				"dueDateReminder": "截止日期提醒"
+				"dueDateReminder": "截止日期提醒",
+				"taskTimeEstimateChanged": "时间估算已变更"
 			},
 			"reminderLeadTimeLabel": "任务截止前的小时数",
 			"connect": "连接 Webhook",
@@ -3289,7 +3294,10 @@
 			"importedBy": "由 {{name}} 导入",
 			"commentedOnForge": "在 {{forge}} 上评论"
 		},
-		"movedFromOtherProject": "将任务从其它项目移动到「{{to}}」"
+		"movedFromOtherProject": "将任务从其它项目移动到「{{to}}」",
+		"changedTimeEstimate": "将时间估算从 {{from}} 改为 {{to}}",
+		"clearedTimeEstimate": "清除了时间估算",
+		"setTimeEstimate": "将时间估算设为 {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3507,7 +3515,9 @@
 			"startDate": "开始日期",
 			"noDate": "无日期",
 			"dates": "日期",
-			"project": "项目"
+			"project": "项目",
+			"noEstimate": "无估算",
+			"timeEstimate": "时间估算"
 		},
 		"move": {
 			"title": "移动任务",
@@ -3586,6 +3596,14 @@
 					"weeks_other": "周",
 					"years_other": "年"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "请使用类似 2h 30m、90m 或 1.5h 的格式。",
+				"placeholder": "例如 2h 30m",
+				"save": "保存",
+				"title": "时间估算",
+				"updateError": "任务时间估算更新失败",
+				"updateSuccess": "任务时间估算更新成功"
 			}
 		},
 		"backlog": {
@@ -3782,7 +3800,9 @@
 			"priorityPlaceholder": "设置优先级…",
 			"assigneePlaceholder": "分配给…",
 			"labelPlaceholder": "添加标签…",
-			"columnPlaceholder": "移至列…"
+			"columnPlaceholder": "移至列…",
+			"setTimeEstimate": "设置时间估算",
+			"updateTimeEstimateError": "更新时间估算失败"
 		},
 		"editor": {
 			"table": {
@@ -3910,6 +3930,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "时间估算"
 		}
 	},
 	"invitations": {

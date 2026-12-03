@@ -153,7 +153,9 @@
 					"orchid": "Ορχιδέα",
 					"sky": "Ουρανός"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Ορισμός",
+				"timeEstimate": "Εκτίμηση χρόνου"
 			}
 		},
 		"plugins": {
@@ -773,7 +775,9 @@
 			"priority": "Προτεραιότητα",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Εμφάνιση της εικόνας που ορίζει ένα έργο πίσω από τον πίνακά του.",
-			"advancedTitle": "Σύνθετα"
+			"advancedTitle": "Σύνθετα",
+			"timeEstimates": "Εκτιμήσεις χρόνου",
+			"timeEstimatesDescription": "Εμφάνιση εκτιμήσεων χρόνου στις εργασίες"
 		},
 		"managedProfile": {
 			"note": "Διαχειρίζεται από τον οργανισμό σας.",
@@ -1137,7 +1141,8 @@
 				"taskStatusChanged": "Αλλαγή κατάστασης",
 				"taskTitleChanged": "Αλλαγή τίτλου",
 				"taskUnassigned": "Αφαίρεση ανάθεσης",
-				"dueDateReminder": "Υπενθύμιση ημερομηνίας λήξης"
+				"dueDateReminder": "Υπενθύμιση ημερομηνίας λήξης",
+				"taskTimeEstimateChanged": "Αλλαγή εκτίμησης χρόνου"
 			},
 			"eventsTitle": "Αποστολή όταν",
 			"secretHint": "Το Kaneo υπογράφει κάθε αίτημα με αυτό και στέλνει το digest στην κεφαλίδα X-Kaneo-Signature.",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "σχολίασε στο {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "άλλαξε την εκτίμηση χρόνου από {{from}} σε {{to}}",
+		"clearedTimeEstimate": "αφαίρεσε την εκτίμηση χρόνου",
+		"setTimeEstimate": "όρισε ως εκτίμηση χρόνου την {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Ημερομηνία έναρξης",
 			"noDate": "Χωρίς ημερομηνία",
 			"dates": "Ημερομηνίες",
-			"project": "Έργο"
+			"project": "Έργο",
+			"noEstimate": "Χωρίς εκτίμηση",
+			"timeEstimate": "Εκτίμηση χρόνου"
 		},
 		"move": {
 			"title": "Μετακίνηση εργασίας",
@@ -3644,6 +3654,14 @@
 					"years_one": "χρόνο",
 					"years_other": "χρόνια"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Χρησιμοποιήστε μορφή όπως 2h 30m, 90m ή 1.5h.",
+				"placeholder": "π.χ. 2h 30m",
+				"save": "Αποθήκευση",
+				"title": "Εκτίμηση χρόνου",
+				"updateError": "Αποτυχία ενημέρωσης εκτίμησης χρόνου της εργασίας",
+				"updateSuccess": "Η εκτίμηση χρόνου της εργασίας ενημερώθηκε με επιτυχία"
 			}
 		},
 		"backlog": {
@@ -3827,7 +3845,9 @@
 			"priorityPlaceholder": "Ορισμός προτεραιότητας…",
 			"assigneePlaceholder": "Ανάθεση σε…",
 			"labelPlaceholder": "Προσθήκη ετικέτας…",
-			"columnPlaceholder": "Μετακίνηση σε στήλη…"
+			"columnPlaceholder": "Μετακίνηση σε στήλη…",
+			"setTimeEstimate": "Ορισμός εκτίμησης χρόνου",
+			"updateTimeEstimateError": "Αποτυχία ενημέρωσης εκτίμησης χρόνου"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Εκτίμηση χρόνου"
 		}
 	},
 	"invitations": {

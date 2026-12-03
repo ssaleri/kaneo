@@ -33,6 +33,7 @@ async function getTask(taskId: string, board = false, userId?: string) {
       startDate: taskTable.startDate,
       dueDate: taskTable.dueDate,
       recurrence: taskTable.recurrence,
+      timeEstimate: taskTable.timeEstimate,
       position: taskTable.position,
       createdAt: taskTable.createdAt,
       userId: taskTable.userId,

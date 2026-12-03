@@ -1,9 +1,10 @@
-import { Calendar, CalendarDays, Flag } from "lucide-react";
+import { Calendar, CalendarDays, Flag, Timer } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import icons from "@/constants/project-icons";
 import { getColumnIcon } from "@/lib/column";
 import { cn } from "@/lib/cn";
 import { formatDateShort } from "@/lib/format";
+import { formatTimeEstimate } from "@/lib/time-estimate";
 import { getPriorityLabel } from "@/lib/i18n/domain";
 import { getPriorityIcon } from "@/lib/priority";
 import { TaskCustomFieldRows } from "../custom-fields/task-custom-field-rows";
@@ -16,6 +17,7 @@ import TaskPriorityPopover from "../task-priority-popover";
 import { TaskRecurrenceBadge } from "../task-recurrence-badge";
 import TaskStartDatePopover from "../task-start-date-popover";
 import TaskStatusPopover from "../task-status-popover";
+import TaskTimeEstimatePopover from "../task-time-estimate-popover";
 import { AssigneeAvatar } from "./assignee-avatar";
 import { dueDateTextClass } from "./due-date-text-class";
 import { LabelsValue } from "./labels-value";
@@ -177,6 +179,24 @@ export function PropertiesRail({
               </PropertyValue>
             </TaskDueDatePopover>
           </div>
+        </PropertyRow>
+
+        <PropertyRow label={t("tasks:properties.timeEstimate")}>
+          <TaskTimeEstimatePopover task={task}>
+            <PropertyValue data-task-action="timeEstimate">
+              <Timer className="text-muted-foreground" />
+              <span
+                className={cn(
+                  "truncate",
+                  task.timeEstimate == null && "text-muted-foreground",
+                )}
+              >
+                {task.timeEstimate != null
+                  ? formatTimeEstimate(task.timeEstimate)
+                  : t("tasks:properties.noEstimate")}
+              </span>
+            </PropertyValue>
+          </TaskTimeEstimatePopover>
         </PropertyRow>
 
         <PropertyRow label={t("tasks:properties.project")}>

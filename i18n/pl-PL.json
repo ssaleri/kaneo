@@ -153,7 +153,9 @@
 					"orchid": "Orchidea",
 					"sky": "Niebo"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Ustaw",
+				"timeEstimate": "Szacowany czas"
 			}
 		},
 		"plugins": {
@@ -1270,7 +1272,10 @@
 		"moved": "przeniósł(ęła) zadanie z \"{{from}}\" do \"{{to}}\"",
 		"setDueDate": "ustawił(a) termin na {{date}}",
 		"unassigned": "usunął(ęła) przypisanie zadania",
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "zmienił(a) szacowany czas z {{from}} na {{to}}",
+		"clearedTimeEstimate": "usunął(ęła) szacowany czas",
+		"setTimeEstimate": "ustawił(a) szacowany czas na {{estimate}}"
 	},
 	"settings": {
 		"advancedSettings": "Ustawienia zaawansowane",
@@ -1403,7 +1408,8 @@
 				"taskPriorityChanged": "Zmieniono priorytet",
 				"taskStatusChanged": "Zmieniono status",
 				"taskTitleChanged": "Zmieniono tytuł",
-				"taskUnassigned": "Usunięto przypisanie zadania"
+				"taskUnassigned": "Usunięto przypisanie zadania",
+				"taskTimeEstimateChanged": "Zmieniono szacowany czas"
 			},
 			"eventsTitle": "Kiedy wysyłać",
 			"reminderLeadTimeLabel": "Liczba godzin przed terminem zadania",
@@ -1708,7 +1714,9 @@
 			"weekStartsOnSunday": "Niedziela",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Pokazuj obraz ustawiony przez projekt za jego tablicą.",
-			"advancedTitle": "Zaawansowane"
+			"advancedTitle": "Zaawansowane",
+			"timeEstimates": "Szacunki czasu",
+			"timeEstimatesDescription": "Pokazuj szacunki czasu na zadaniach"
 		},
 		"managedProfile": {
 			"note": "Zarządzane przez Twoją organizację.",
@@ -3859,7 +3867,9 @@
 			"priorityPlaceholder": "Ustaw priorytet…",
 			"assigneePlaceholder": "Przypisz do…",
 			"labelPlaceholder": "Dodaj etykietę…",
-			"columnPlaceholder": "Przenieś do kolumny…"
+			"columnPlaceholder": "Przenieś do kolumny…",
+			"setTimeEstimate": "Ustaw szacowany czas",
+			"updateTimeEstimateError": "Nie udało się zaktualizować szacowanego czasu"
 		},
 		"common": {
 			"loadingTask": "Ładowanie zadania...",
@@ -4159,6 +4169,14 @@
 					"years_one": "rok",
 					"years_other": "roku"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Użyj formatu np. 2h 30m, 90m lub 1.5h.",
+				"placeholder": "np. 2h 30m",
+				"save": "Zapisz",
+				"title": "Szacowany czas",
+				"updateError": "Nie udało się zaktualizować szacowanego czasu zadania",
+				"updateSuccess": "Pomyślnie zaktualizowano szacowany czas zadania"
 			}
 		},
 		"pr": {
@@ -4192,7 +4210,9 @@
 			"startDate": "Data rozpoczęcia",
 			"title": "Właściwości",
 			"dates": "Daty",
-			"project": "Projekt"
+			"project": "Projekt",
+			"noEstimate": "Brak szacunku",
+			"timeEstimate": "Szacowany czas"
 		},
 		"relations": {
 			"blocks": "Blokuje",
@@ -4414,6 +4434,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Szacowany czas"
 		}
 	},
 	"press": {

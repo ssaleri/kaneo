@@ -153,7 +153,9 @@
 					"orchid": "Орхидеја",
 					"sky": "Небо"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Постави",
+				"timeEstimate": "Проценка на време"
 			}
 		},
 		"plugins": {
@@ -773,7 +775,9 @@
 			"priority": "Приоритет",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Прикажи ја сликата што проектот ја поставува зад својата табла.",
-			"advancedTitle": "Напредно"
+			"advancedTitle": "Напредно",
+			"timeEstimates": "Проценки на време",
+			"timeEstimatesDescription": "Прикажи проценки на време на задачите"
 		},
 		"managedProfile": {
 			"note": "Се управува од твојата организација.",
@@ -1157,7 +1161,8 @@
 				"taskDueDateChanged": "Променет краен рок",
 				"taskAssigneeChanged": "Променето доделување",
 				"taskUnassigned": "Одземено доделување",
-				"dueDateReminder": "Потсетник за краен рок"
+				"dueDateReminder": "Потсетник за краен рок",
+				"taskTimeEstimateChanged": "Променета проценка на време"
 			},
 			"connect": "Поврзи webhook",
 			"reminderLeadTimeLabel": "Часови пред крајниот рок на задачата",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "коментираше на {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "ја промени проценката на време од {{from}} во {{to}}",
+		"clearedTimeEstimate": "ја исчисти проценката на време",
+		"setTimeEstimate": "ја постави проценката на време на {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Почетен датум",
 			"noDate": "Без датум",
 			"dates": "Датуми",
-			"project": "Проект"
+			"project": "Проект",
+			"noEstimate": "Без проценка",
+			"timeEstimate": "Проценка на време"
 		},
 		"move": {
 			"title": "Премести задача",
@@ -3644,6 +3654,14 @@
 					"years_one": "година",
 					"years_other": "години"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Користете формат како 2h 30m, 90m или 1.5h.",
+				"placeholder": "на пр. 2h 30m",
+				"save": "Зачувај",
+				"title": "Проценка на време",
+				"updateError": "Неуспешно ажурирање на проценката на време на задачата",
+				"updateSuccess": "Проценката на време на задачата е успешно ажурирана"
 			}
 		},
 		"backlog": {
@@ -3827,7 +3845,9 @@
 			"priorityPlaceholder": "Постави приоритет…",
 			"assigneePlaceholder": "Додели на…",
 			"labelPlaceholder": "Додај ознака…",
-			"columnPlaceholder": "Премести во колона…"
+			"columnPlaceholder": "Премести во колона…",
+			"setTimeEstimate": "Постави проценка на време",
+			"updateTimeEstimateError": "Неуспешно ажурирање на проценка на време"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Проценка на време"
 		}
 	},
 	"invitations": {

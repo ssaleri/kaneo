@@ -153,7 +153,9 @@
 					"orchid": "Orchidee",
 					"sky": "Himmel"
 				},
-				"statusLoadError": "Die Projektstatus konnten nicht geladen werden."
+				"statusLoadError": "Die Projektstatus konnten nicht geladen werden.",
+				"setTimeEstimate": "Festlegen",
+				"timeEstimate": "Zeitschätzung"
 			}
 		},
 		"plugins": {
@@ -936,7 +938,9 @@
 			"priority": "Priorität",
 			"projectBackgrounds": "Projekthintergründe",
 			"projectBackgroundsDescription": "Das Hintergrundbild eines Projekts hinter seinem Board anzeigen.",
-			"advancedTitle": "Erweitert"
+			"advancedTitle": "Erweitert",
+			"timeEstimates": "Zeitschätzungen",
+			"timeEstimatesDescription": "Zeitschätzungen auf Aufgaben anzeigen"
 		},
 		"managedProfile": {
 			"note": "Von deiner Organisation verwaltet.",
@@ -1320,7 +1324,8 @@
 				"taskDueDateChanged": "Fälligkeitsdatum geändert",
 				"taskAssigneeChanged": "Zuweisung geändert",
 				"taskUnassigned": "Zuweisung entfernt",
-				"dueDateReminder": "Fälligkeitserinnerung"
+				"dueDateReminder": "Fälligkeitserinnerung",
+				"taskTimeEstimateChanged": "Zeitschätzung geändert"
 			},
 			"reminderLeadTimeLabel": "Stunden vor Fälligkeit einer Aufgabe",
 			"connect": "Webhook verbinden",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Importiert von {{name}}",
 			"commentedOnForge": "hat auf {{forge}} kommentiert"
 		},
-		"movedFromOtherProject": "hat die Aufgabe aus einem anderen Projekt nach „{{to}}“ verschoben"
+		"movedFromOtherProject": "hat die Aufgabe aus einem anderen Projekt nach „{{to}}“ verschoben",
+		"changedTimeEstimate": "hat die Zeitschätzung von {{from}} zu {{to}} geändert",
+		"clearedTimeEstimate": "hat die Zeitschätzung entfernt",
+		"setTimeEstimate": "hat die Zeitschätzung auf {{estimate}} gesetzt"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Startdatum",
 			"noDate": "Kein Datum",
 			"dates": "Termine",
-			"project": "Projekt"
+			"project": "Projekt",
+			"noEstimate": "Keine Schätzung",
+			"timeEstimate": "Zeitschätzung"
 		},
 		"move": {
 			"title": "Aufgabe verschieben",
@@ -3644,6 +3654,14 @@
 					"years_one": "Jahr",
 					"years_other": "Jahre"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Verwende ein Format wie 2h 30m, 90m oder 1.5h.",
+				"placeholder": "z.B. 2h 30m",
+				"save": "Speichern",
+				"title": "Zeitschätzung",
+				"updateError": "Zeitschätzung der Aufgabe konnte nicht aktualisiert werden",
+				"updateSuccess": "Zeitschätzung der Aufgabe erfolgreich aktualisiert"
 			}
 		},
 		"backlog": {
@@ -3827,7 +3845,9 @@
 			"priorityPlaceholder": "Priorität festlegen…",
 			"assigneePlaceholder": "Zuweisen an…",
 			"labelPlaceholder": "Label hinzufügen…",
-			"columnPlaceholder": "In Spalte verschieben…"
+			"columnPlaceholder": "In Spalte verschieben…",
+			"setTimeEstimate": "Zeitschätzung festlegen",
+			"updateTimeEstimateError": "Zeitschätzung konnte nicht aktualisiert werden"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Zeitschätzung"
 		}
 	},
 	"invitations": {

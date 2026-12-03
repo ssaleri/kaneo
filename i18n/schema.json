@@ -572,6 +572,12 @@
 										"lagoon",
 										"orchid"
 									]
+								},
+								"timeEstimate": {
+									"type": "string"
+								},
+								"setTimeEstimate": {
+									"type": "string"
 								}
 							},
 							"required": [
@@ -1543,13 +1549,7 @@
 									"required": ["title", "description"]
 								}
 							},
-							"required": [
-								"drag",
-								"details",
-								"invite",
-								"integrations",
-								"create"
-							]
+							"required": ["drag", "details", "invite", "integrations", "create"]
 						},
 						"progress": {
 							"type": "string"
@@ -4804,6 +4804,12 @@
 						},
 						"advancedTitle": {
 							"type": "string"
+						},
+						"timeEstimates": {
+							"type": "string"
+						},
+						"timeEstimatesDescription": {
+							"type": "string"
 						}
 					},
 					"required": [
@@ -6266,13 +6272,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"enabled",
-								"disabled",
-								"saved",
-								"invalid",
-								"updateError"
-							]
+							"required": ["enabled", "disabled", "saved", "invalid", "updateError"]
 						}
 					},
 					"required": [
@@ -6451,13 +6451,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"title",
-								"description",
-								"started",
-								"empty",
-								"loadError"
-							]
+							"required": ["title", "description", "started", "empty", "loadError"]
 						},
 						"status": {
 							"type": "object",
@@ -7692,12 +7686,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"nameRequired",
-								"keyRequired",
-								"keyMax",
-								"iconRequired"
-							]
+							"required": ["nameRequired", "keyRequired", "keyMax", "iconRequired"]
 						},
 						"moveProject": {
 							"type": "string"
@@ -9331,6 +9320,9 @@
 									"type": "string"
 								},
 								"dueDateReminder": {
+									"type": "string"
+								},
+								"taskTimeEstimateChanged": {
 									"type": "string"
 								}
 							},
@@ -12420,11 +12412,7 @@
 							"type": "string"
 						}
 					},
-					"required": [
-						"settingsTitle",
-						"backToWorkspace",
-						"settingsWorkspaceTab"
-					]
+					"required": ["settingsTitle", "backToWorkspace", "settingsWorkspaceTab"]
 				},
 				"projectSettings": {
 					"type": "object",
@@ -13701,6 +13689,15 @@
 						"importedFrom",
 						"importedBy"
 					]
+				},
+				"clearedTimeEstimate": {
+					"type": "string"
+				},
+				"setTimeEstimate": {
+					"type": "string"
+				},
+				"changedTimeEstimate": {
+					"type": "string"
 				}
 			},
 			"required": [
@@ -13789,14 +13786,7 @@
 							"type": "string"
 						}
 					},
-					"required": [
-						"label",
-						"no-priority",
-						"low",
-						"medium",
-						"high",
-						"urgent"
-					]
+					"required": ["label", "no-priority", "low", "medium", "high", "urgent"]
 				},
 				"view": {
 					"type": "object",
@@ -13943,12 +13933,7 @@
 											"type": "string"
 										}
 									},
-									"required": [
-										"loading",
-										"failed",
-										"imageSuccess",
-										"fileSuccess"
-									]
+									"required": ["loading", "failed", "imageSuccess", "fileSuccess"]
 								},
 								"slash": {
 									"type": "object",
@@ -14262,13 +14247,7 @@
 											"type": "string"
 										}
 									},
-									"required": [
-										"large",
-										"medium",
-										"reset",
-										"resizeHandle",
-										"small"
-									]
+									"required": ["large", "medium", "reset", "resizeHandle", "small"]
 								},
 								"saved": {
 									"type": "string"
@@ -14503,6 +14482,12 @@
 						},
 						"project": {
 							"type": "string"
+						},
+						"timeEstimate": {
+							"type": "string"
+						},
+						"noEstimate": {
+							"type": "string"
 						}
 					},
 					"required": [
@@ -14644,13 +14629,7 @@
 											"type": "string"
 										}
 									},
-									"required": [
-										"daily",
-										"weekly",
-										"monthly",
-										"yearly",
-										"periodically"
-									]
+									"required": ["daily", "weekly", "monthly", "yearly", "periodically"]
 								},
 								"every": {
 									"type": "string"
@@ -14874,6 +14853,38 @@
 								"createError",
 								"colors",
 								"editLabels"
+							]
+						},
+						"timeEstimate": {
+							"type": "object",
+							"additionalProperties": false,
+							"properties": {
+								"title": {
+									"type": "string"
+								},
+								"placeholder": {
+									"type": "string"
+								},
+								"save": {
+									"type": "string"
+								},
+								"invalid": {
+									"type": "string"
+								},
+								"updateSuccess": {
+									"type": "string"
+								},
+								"updateError": {
+									"type": "string"
+								}
+							},
+							"required": [
+								"title",
+								"placeholder",
+								"save",
+								"invalid",
+								"updateSuccess",
+								"updateError"
 							]
 						}
 					},
@@ -15934,6 +15945,12 @@
 						},
 						"columnPlaceholder": {
 							"type": "string"
+						},
+						"setTimeEstimate": {
+							"type": "string"
+						},
+						"updateTimeEstimateError": {
+							"type": "string"
 						}
 					},
 					"required": [
@@ -16580,6 +16597,16 @@
 						"updateError",
 						"createError"
 					]
+				},
+				"timeEstimate": {
+					"type": "object",
+					"additionalProperties": false,
+					"properties": {
+						"label": {
+							"type": "string"
+						}
+					},
+					"required": ["label"]
 				}
 			},
 			"required": [
@@ -17168,13 +17195,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"title",
-								"commented",
-								"updated",
-								"empty",
-								"loadError"
-							]
+							"required": ["title", "commented", "updated", "empty", "loadError"]
 						}
 					},
 					"required": [
@@ -20296,13 +20317,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"title",
-								"body",
-								"create",
-								"joinWithLink",
-								"signedInAs"
-							]
+							"required": ["title", "body", "create", "joinWithLink", "signedInAs"]
 						},
 						"switchWorkspace": {
 							"type": "string"
@@ -21607,14 +21622,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"minutes15",
-								"hour1",
-								"hours3",
-								"day1",
-								"days2",
-								"week1"
-							]
+							"required": ["minutes15", "hour1", "hours3", "day1", "days2", "week1"]
 						},
 						"channel": {
 							"type": "object",
@@ -21974,13 +21982,7 @@
 									"type": "string"
 								}
 							},
-							"required": [
-								"roleUpdated",
-								"removed",
-								"resent",
-								"canceled",
-								"sent"
-							]
+							"required": ["roleUpdated", "removed", "resent", "canceled", "sent"]
 						}
 					},
 					"required": [

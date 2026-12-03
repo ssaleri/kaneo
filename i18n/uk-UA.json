@@ -153,7 +153,9 @@
 					"orchid": "Орхідея",
 					"sky": "Небо"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Задати",
+				"timeEstimate": "Оцінка часу"
 			}
 		},
 		"plugins": {
@@ -789,7 +791,9 @@
 			"priority": "Пріоритет",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Показувати зображення, яке проєкт задає за своєю дошкою.",
-			"advancedTitle": "Додатково"
+			"advancedTitle": "Додатково",
+			"timeEstimates": "Оцінки часу",
+			"timeEstimatesDescription": "Показувати оцінки часу в задачах"
 		},
 		"managedProfile": {
 			"note": "Керується вашою організацією.",
@@ -1173,7 +1177,8 @@
 				"taskDueDateChanged": "Змінено дату завершення",
 				"taskAssigneeChanged": "Змінено виконавця",
 				"taskUnassigned": "Призначення знято",
-				"dueDateReminder": "Нагадування про дату завершення"
+				"dueDateReminder": "Нагадування про дату завершення",
+				"taskTimeEstimateChanged": "Оцінку часу змінено"
 			},
 			"connect": "Підключити вебхук",
 			"reminderLeadTimeLabel": "Кількість годин до дати завершення завдання",
@@ -3451,7 +3456,10 @@
 		},
 		"moved": "перемістив завдання з «{{from}}» до «{{to}}»",
 		"created": "створив це завдання",
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "змінив оцінку часу з {{from}} на {{to}}",
+		"clearedTimeEstimate": "очистив оцінку часу",
+		"setTimeEstimate": "встановив оцінку часу на {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3669,7 +3677,9 @@
 			"startDate": "Дата початку",
 			"noDate": "Немає дати",
 			"dates": "Дати",
-			"project": "Проєкт"
+			"project": "Проєкт",
+			"noEstimate": "Без оцінки",
+			"timeEstimate": "Оцінка часу"
 		},
 		"move": {
 			"title": "Перемістити завдання",
@@ -3760,6 +3770,14 @@
 					"years_one": "рік",
 					"years_other": "року"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Використовуйте формат, наприклад 2h 30m, 90m або 1.5h.",
+				"placeholder": "наприклад, 2h 30m",
+				"save": "Зберегти",
+				"title": "Оцінка часу",
+				"updateError": "Не вдалося оновити оцінку часу задачі",
+				"updateSuccess": "Оцінку часу задачі успішно оновлено"
 			}
 		},
 		"backlog": {
@@ -3949,7 +3967,9 @@
 			"priorityPlaceholder": "Встановити пріоритет…",
 			"assigneePlaceholder": "Призначити…",
 			"labelPlaceholder": "Додати мітку…",
-			"columnPlaceholder": "Перемістити в колонку…"
+			"columnPlaceholder": "Перемістити в колонку…",
+			"setTimeEstimate": "Встановити оцінку часу",
+			"updateTimeEstimateError": "Не вдалося оновити оцінку часу"
 		},
 		"editor": {
 			"table": {
@@ -4126,6 +4146,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Оцінка часу"
 		}
 	},
 	"invitations": {

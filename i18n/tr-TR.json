@@ -153,7 +153,9 @@
 					"orchid": "Orkide",
 					"sky": "Gökyüzü"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Belirle",
+				"timeEstimate": "Süre tahmini"
 			}
 		},
 		"plugins": {
@@ -773,7 +775,9 @@
 			"priority": "Öncelik",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Projenin panosunun arkasına ayarladığı görseli göster.",
-			"advancedTitle": "Gelişmiş"
+			"advancedTitle": "Gelişmiş",
+			"timeEstimates": "Süre tahminleri",
+			"timeEstimatesDescription": "Görevlerde süre tahminlerini göster"
 		},
 		"managedProfile": {
 			"note": "Kuruluşunuz tarafından yönetiliyor.",
@@ -1157,7 +1161,8 @@
 				"taskDueDateChanged": "Bitiş tarihi değişti",
 				"taskAssigneeChanged": "Atanan kişi değişti",
 				"taskUnassigned": "Atama kaldırıldı",
-				"dueDateReminder": "Bitiş tarihi hatırlatması"
+				"dueDateReminder": "Bitiş tarihi hatırlatması",
+				"taskTimeEstimateChanged": "Süre tahmini değişti"
 			},
 			"connect": "Webhook bağla",
 			"reminderLeadTimeLabel": "Talebin bitiş tarihinden kaç saat önce",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "{{forge}}'da yorum yaptı"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "süre tahminini {{from}} yerine {{to}} olarak değiştirdi",
+		"clearedTimeEstimate": "süre tahminini temizledi",
+		"setTimeEstimate": "süre tahminini {{estimate}} olarak ayarladı"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Başlangıç tarihi",
 			"noDate": "Tarih yok",
 			"dates": "Tarihler",
-			"project": "Proje"
+			"project": "Proje",
+			"noEstimate": "Tahmin yok",
+			"timeEstimate": "Süre tahmini"
 		},
 		"move": {
 			"title": "Talebi taşı",
@@ -3644,6 +3654,14 @@
 					"years_one": "yılda",
 					"years_other": "yılda"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "2h 30m, 90m veya 1.5h gibi bir biçim kullanın.",
+				"placeholder": "örn. 2h 30m",
+				"save": "Kaydet",
+				"title": "Süre tahmini",
+				"updateError": "Görev süre tahmini güncellenemedi",
+				"updateSuccess": "Görev süre tahmini başarıyla güncellendi"
 			}
 		},
 		"backlog": {
@@ -3827,7 +3845,9 @@
 			"priorityPlaceholder": "Öncelik belirle…",
 			"assigneePlaceholder": "Ata…",
 			"labelPlaceholder": "Etiket ekle…",
-			"columnPlaceholder": "Sütuna taşı…"
+			"columnPlaceholder": "Sütuna taşı…",
+			"setTimeEstimate": "Süre Tahmini Belirle",
+			"updateTimeEstimateError": "Süre tahmini güncellenemedi"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Süre tahmini"
 		}
 	},
 	"invitations": {

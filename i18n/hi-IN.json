@@ -153,7 +153,9 @@
 					"orchid": "ऑर्किड",
 					"sky": "आकाश"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "सेट करें",
+				"timeEstimate": "समय अनुमान"
 			}
 		},
 		"plugins": {
@@ -773,7 +775,9 @@
 			"priority": "प्राथमिकता",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "प्रोजेक्ट द्वारा अपने बोर्ड के पीछे सेट की गई छवि दिखाएँ।",
-			"advancedTitle": "उन्नत"
+			"advancedTitle": "उन्नत",
+			"timeEstimates": "समय अनुमान",
+			"timeEstimatesDescription": "कार्यों पर समय अनुमान दिखाएँ"
 		},
 		"managedProfile": {
 			"note": "आपके संगठन द्वारा प्रबंधित।",
@@ -1404,7 +1408,8 @@
 				"taskDueDateChanged": "नियत तारीख बदली",
 				"taskAssigneeChanged": "सौंपा गया बदला",
 				"taskUnassigned": "कार्य असाइन हटाया",
-				"dueDateReminder": "नियत तारीख अनुस्मारक"
+				"dueDateReminder": "नियत तारीख अनुस्मारक",
+				"taskTimeEstimateChanged": "समय अनुमान बदला"
 			},
 			"reminderLeadTimeLabel": "कार्य की नियत तारीख से पहले के घंटे",
 			"connect": "वेबहुक कनेक्ट करें",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "{{forge}} पर टिप्पणी की"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "समय अनुमान {{from}} से {{to}} में बदला",
+		"clearedTimeEstimate": "समय अनुमान साफ़ किया",
+		"setTimeEstimate": "समय अनुमान {{estimate}} सेट किया"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "शुरू की तारीख",
 			"noDate": "कोई तारीख नहीं",
 			"dates": "तारीखें",
-			"project": "प्रोजेक्ट"
+			"project": "प्रोजेक्ट",
+			"noEstimate": "कोई अनुमान नहीं",
+			"timeEstimate": "समय अनुमान"
 		},
 		"move": {
 			"title": "कार्य ले जाएँ",
@@ -3644,6 +3654,14 @@
 					"years_one": "साल",
 					"years_other": "साल"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "2h 30m, 90m या 1.5h जैसा प्रारूप इस्तेमाल करें।",
+				"placeholder": "जैसे 2h 30m",
+				"save": "सहेजें",
+				"title": "समय अनुमान",
+				"updateError": "कार्य का समय अनुमान अपडेट करने में विफल",
+				"updateSuccess": "कार्य का समय अनुमान सफलतापूर्वक अपडेट किया गया"
 			}
 		},
 		"backlog": {
@@ -3827,7 +3845,9 @@
 			"priorityPlaceholder": "प्राथमिकता सेट करें…",
 			"assigneePlaceholder": "असाइन करें…",
 			"labelPlaceholder": "लेबल जोड़ें…",
-			"columnPlaceholder": "कॉलम में ले जाएँ…"
+			"columnPlaceholder": "कॉलम में ले जाएँ…",
+			"setTimeEstimate": "समय अनुमान सेट करें",
+			"updateTimeEstimateError": "समय अनुमान अपडेट करने में विफल"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "समय अनुमान"
 		}
 	},
 	"invitations": {

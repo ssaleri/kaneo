@@ -153,7 +153,9 @@
 					"orchid": "Orchidée",
 					"sky": "Ciel"
 				},
-				"statusLoadError": "Impossible de charger les statuts du projet."
+				"statusLoadError": "Impossible de charger les statuts du projet.",
+				"setTimeEstimate": "Définir",
+				"timeEstimate": "Estimation du temps"
 			}
 		},
 		"plugins": {
@@ -781,7 +783,9 @@
 			"priority": "Priorité",
 			"projectBackgrounds": "Arrière-plans des projets",
 			"projectBackgroundsDescription": "Afficher l'image définie par un projet derrière son tableau.",
-			"advancedTitle": "Avancé"
+			"advancedTitle": "Avancé",
+			"timeEstimates": "Estimations du temps",
+			"timeEstimatesDescription": "Afficher les estimations du temps sur les tâches"
 		},
 		"managedProfile": {
 			"note": "Géré par votre organisation.",
@@ -1165,7 +1169,8 @@
 				"taskDueDateChanged": "Date d'échéance modifiée",
 				"taskAssigneeChanged": "Assigné modifié",
 				"taskUnassigned": "Tâche désassignée",
-				"dueDateReminder": "Rappel d'échéance"
+				"dueDateReminder": "Rappel d'échéance",
+				"taskTimeEstimateChanged": "Estimation du temps modifiée"
 			},
 			"connect": "Connecter le webhook",
 			"reminderLeadTimeLabel": "Heures avant l'échéance d'une tâche",
@@ -3397,7 +3402,10 @@
 			"importedBy": "Importé par {{name}}",
 			"commentedOnForge": "a commenté sur {{forge}}"
 		},
-		"movedFromOtherProject": "a déplacé la tâche depuis un autre projet vers « {{to}} »"
+		"movedFromOtherProject": "a déplacé la tâche depuis un autre projet vers « {{to}} »",
+		"changedTimeEstimate": "a changé l'estimation du temps de {{from}} à {{to}}",
+		"clearedTimeEstimate": "a effacé l'estimation du temps",
+		"setTimeEstimate": "a défini l'estimation du temps à {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3615,7 +3623,9 @@
 			"startDate": "Date de début",
 			"noDate": "Pas de date",
 			"dates": "Dates",
-			"project": "Projet"
+			"project": "Projet",
+			"noEstimate": "Pas d'estimation",
+			"timeEstimate": "Estimation du temps"
 		},
 		"move": {
 			"title": "Déplacer la tâche",
@@ -3702,6 +3712,14 @@
 					"years_one": "an",
 					"years_other": "ans"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Utilisez un format comme 2h 30m, 90m ou 1.5h.",
+				"placeholder": "ex. 2h 30m",
+				"save": "Enregistrer",
+				"title": "Estimation du temps",
+				"updateError": "Échec de la mise à jour de l'estimation du temps de la tâche",
+				"updateSuccess": "Estimation du temps de la tâche mise à jour avec succès"
 			}
 		},
 		"backlog": {
@@ -3888,7 +3906,9 @@
 			"priorityPlaceholder": "Définir la priorité…",
 			"assigneePlaceholder": "Assigner à…",
 			"labelPlaceholder": "Ajouter une étiquette…",
-			"columnPlaceholder": "Déplacer vers la colonne…"
+			"columnPlaceholder": "Déplacer vers la colonne…",
+			"setTimeEstimate": "Définir l'estimation du temps",
+			"updateTimeEstimateError": "Échec de la mise à jour de l'estimation du temps"
 		},
 		"editor": {
 			"table": {
@@ -4054,6 +4074,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Estimation du temps"
 		}
 	},
 	"invitations": {

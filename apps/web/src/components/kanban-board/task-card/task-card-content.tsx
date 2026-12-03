@@ -19,6 +19,7 @@ import { CheckboxMark } from "@/components/custom-fields/checkbox-mark";
 import { AssigneeButton } from "@/components/task-chips/assignee-button";
 import { ChecklistChip } from "@/components/task-chips/checklist-chip";
 import { DueDateChip } from "@/components/task-chips/due-date-chip";
+import { TimeEstimateChip } from "@/components/task-chips/time-estimate-chip";
 import { LabelChips } from "@/components/task-chips/label-chips";
 import { PriorityChip } from "@/components/task-chips/priority-chip";
 import { SubtasksChip } from "@/components/task-chips/subtasks-chip";
@@ -73,6 +74,7 @@ function TaskCardContent({
     showLabels,
     showTaskNumbers,
     showTaskItemCounts,
+    showTimeEstimates,
   } = useUserPreferencesStore();
 
   const [isDeleteTaskModalOpen, setIsDeleteTaskModalOpen] = useState<
@@ -199,6 +201,7 @@ function TaskCardContent({
               <div className="mt-2.5 flex flex-wrap items-center gap-1 empty:hidden">
                 {showPriority && hasPriority && <PriorityChip task={task} />}
                 {showDueDates && <DueDateChip task={task} />}
+                {showTimeEstimates && <TimeEstimateChip task={task} />}
                 <TaskRecurrenceBadge task={task} />
                 <SubtasksChip task={task} workspaceId={workspaceId} />
                 {showTaskItemCounts && <ChecklistChip task={task} />}

@@ -153,7 +153,9 @@
 					"orchid": "オーキッド",
 					"sky": "スカイ"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "設定",
+				"timeEstimate": "作業時間の見積もり"
 			}
 		},
 		"plugins": {
@@ -765,7 +767,9 @@
 			"priority": "優先度",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "プロジェクトがボードの背景に設定した画像を表示します。",
-			"advancedTitle": "詳細設定"
+			"advancedTitle": "詳細設定",
+			"timeEstimates": "作業時間の見積もり",
+			"timeEstimatesDescription": "タスクに作業時間の見積もりを表示する"
 		},
 		"managedProfile": {
 			"note": "組織によって管理されています。",
@@ -1395,7 +1399,8 @@
 				"taskDueDateChanged": "期限の変更",
 				"taskAssigneeChanged": "担当者の変更",
 				"taskUnassigned": "担当者の解除",
-				"dueDateReminder": "期限リマインダー"
+				"dueDateReminder": "期限リマインダー",
+				"taskTimeEstimateChanged": "作業時間の見積もりの変更"
 			},
 			"reminderLeadTimeLabel": "タスクの期限の何時間前か",
 			"connect": "Webhook を接続",
@@ -3289,7 +3294,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "{{forge}} でコメント"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "が作業時間の見積もりを {{from}} から {{to}} に変更しました",
+		"clearedTimeEstimate": "が作業時間の見積もりをクリアしました",
+		"setTimeEstimate": "が作業時間の見積もりを {{estimate}} に設定しました"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3507,7 +3515,9 @@
 			"startDate": "開始日",
 			"noDate": "日付なし",
 			"dates": "日付",
-			"project": "プロジェクト"
+			"project": "プロジェクト",
+			"noEstimate": "見積もりなし",
+			"timeEstimate": "作業時間の見積もり"
 		},
 		"move": {
 			"title": "タスクを移動",
@@ -3586,6 +3596,14 @@
 					"weeks_other": "週間ごと",
 					"years_other": "年ごと"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "2h 30m、90m、1.5h のような形式で入力してください。",
+				"placeholder": "例: 2h 30m",
+				"save": "保存",
+				"title": "作業時間の見積もり",
+				"updateError": "タスクの作業時間の見積もりの更新に失敗しました",
+				"updateSuccess": "タスクの作業時間の見積もりを更新しました"
 			}
 		},
 		"backlog": {
@@ -3777,7 +3795,9 @@
 			"priorityPlaceholder": "優先度を設定…",
 			"assigneePlaceholder": "担当者を割り当て…",
 			"labelPlaceholder": "ラベルを追加…",
-			"columnPlaceholder": "列に移動…"
+			"columnPlaceholder": "列に移動…",
+			"setTimeEstimate": "作業時間の見積もりを設定",
+			"updateTimeEstimateError": "作業時間の見積もりの更新に失敗しました"
 		},
 		"editor": {
 			"table": {
@@ -3910,6 +3930,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "作業時間の見積もり"
 		}
 	},
 	"invitations": {

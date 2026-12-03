@@ -153,7 +153,9 @@
 					"orchid": "Orchidee",
 					"sky": "Hemel"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Instellen",
+				"timeEstimate": "Tijdschatting"
 			}
 		},
 		"plugins": {
@@ -651,7 +653,9 @@
 			"priority": "Prioriteit",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Toon de afbeelding die een project achter het bord instelt.",
-			"advancedTitle": "Geavanceerd"
+			"advancedTitle": "Geavanceerd",
+			"timeEstimates": "Tijdschattingen",
+			"timeEstimatesDescription": "Toon tijdschattingen op taken"
 		},
 		"managedProfile": {
 			"note": "Beheerd door je organisatie.",
@@ -1002,7 +1006,8 @@
 				"taskDueDateChanged": "Einddatum gewijzigd",
 				"taskAssigneeChanged": "Toewijzing gewijzigd",
 				"taskUnassigned": "Toewijzing verwijderd",
-				"dueDateReminder": "Herinnering voor einddatum"
+				"dueDateReminder": "Herinnering voor einddatum",
+				"taskTimeEstimateChanged": "Tijdschatting gewijzigd"
 			},
 			"connect": "Webhook verbinden",
 			"reminderLeadTimeLabel": "Uren voordat een taak vervalt",
@@ -3343,7 +3348,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "heeft gereageerd op {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "heeft de tijdschatting gewijzigd van {{from}} naar {{to}}",
+		"clearedTimeEstimate": "heeft de tijdschatting verwijderd",
+		"setTimeEstimate": "heeft de tijdschatting ingesteld op {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3561,7 +3569,9 @@
 			"startDate": "Startdatum",
 			"noDate": "Geen datum",
 			"dates": "Datums",
-			"project": "Project"
+			"project": "Project",
+			"noEstimate": "Geen schatting",
+			"timeEstimate": "Tijdschatting"
 		},
 		"popover": {
 			"assignee": {
@@ -3633,6 +3643,14 @@
 					"years_one": "jaar",
 					"years_other": "jaar"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Gebruik een formaat zoals 2h 30m, 90m of 1.5h.",
+				"placeholder": "bijv. 2h 30m",
+				"save": "Opslaan",
+				"title": "Tijdschatting",
+				"updateError": "Bijwerken van tijdschatting van taak mislukt",
+				"updateSuccess": "Tijdschatting van taak succesvol bijgewerkt"
 			}
 		},
 		"backlog": {
@@ -3816,7 +3834,9 @@
 			"priorityPlaceholder": "Prioriteit instellen…",
 			"assigneePlaceholder": "Toewijzen aan…",
 			"labelPlaceholder": "Label toevoegen…",
-			"columnPlaceholder": "Naar kolom verplaatsen…"
+			"columnPlaceholder": "Naar kolom verplaatsen…",
+			"setTimeEstimate": "Tijdschatting instellen",
+			"updateTimeEstimateError": "Bijwerken tijdschatting mislukt"
 		},
 		"move": {
 			"title": "Taak verplaatsen",
@@ -3982,6 +4002,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Tijdschatting"
 		}
 	},
 	"invitations": {

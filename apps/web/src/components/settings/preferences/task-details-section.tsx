@@ -19,6 +19,8 @@ export function TaskDetailsSection() {
     setShowLabels,
     showPriority,
     setShowPriority,
+    showTimeEstimates,
+    setShowTimeEstimates,
     resetDisplayPreferences,
   } = useUserPreferencesStore();
 
@@ -52,6 +54,12 @@ export function TaskDetailsSection() {
       title: t("settings:preferencesPage.priority"),
       checked: showPriority,
       onCheckedChange: setShowPriority,
+    },
+    {
+      id: "timeEstimates",
+      title: t("settings:preferencesPage.timeEstimates"),
+      checked: showTimeEstimates,
+      onCheckedChange: setShowTimeEstimates,
     },
   ];
 

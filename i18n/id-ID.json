@@ -153,7 +153,9 @@
 					"orchid": "Ungu Anggrek",
 					"sky": "Biru Langit"
 				},
-				"statusLoadError": "Project statuses couldn’t be loaded."
+				"statusLoadError": "Project statuses couldn’t be loaded.",
+				"setTimeEstimate": "Atur",
+				"timeEstimate": "Estimasi waktu"
 			}
 		},
 		"plugins": {
@@ -765,7 +767,9 @@
 			"priority": "Prioritas",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Tampilkan gambar yang diatur proyek di belakang papannya.",
-			"advancedTitle": "Lanjutan"
+			"advancedTitle": "Lanjutan",
+			"timeEstimates": "Estimasi waktu",
+			"timeEstimatesDescription": "Tampilkan estimasi waktu pada tugas"
 		},
 		"managedProfile": {
 			"note": "Dikelola oleh organisasi Anda.",
@@ -1149,7 +1153,8 @@
 				"taskDueDateChanged": "Tenggat diubah",
 				"taskAssigneeChanged": "Penanggung jawab diubah",
 				"taskUnassigned": "Penugasan dihapus",
-				"dueDateReminder": "Pengingat tenggat"
+				"dueDateReminder": "Pengingat tenggat",
+				"taskTimeEstimateChanged": "Estimasi waktu diubah"
 			},
 			"connect": "Hubungkan webhook",
 			"reminderLeadTimeLabel": "Jam sebelum tenggat tugas",
@@ -3289,7 +3294,10 @@
 			"importedBy": "Imported by {{name}}",
 			"commentedOnForge": "berkomentar di {{forge}}"
 		},
-		"movedFromOtherProject": "moved task from another project to \"{{to}}\""
+		"movedFromOtherProject": "moved task from another project to \"{{to}}\"",
+		"changedTimeEstimate": "mengubah estimasi waktu dari {{from}} menjadi {{to}}",
+		"clearedTimeEstimate": "menghapus estimasi waktu",
+		"setTimeEstimate": "mengatur estimasi waktu ke {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3507,7 +3515,9 @@
 			"startDate": "Tanggal mulai",
 			"noDate": "Tanpa tanggal",
 			"dates": "Tanggal",
-			"project": "Proyek"
+			"project": "Proyek",
+			"noEstimate": "Tanpa estimasi",
+			"timeEstimate": "Estimasi waktu"
 		},
 		"move": {
 			"title": "Pindahkan tugas",
@@ -3586,6 +3596,14 @@
 					"weeks_other": "minggu",
 					"years_other": "tahun"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Gunakan format seperti 2h 30m, 90m, atau 1.5h.",
+				"placeholder": "cth. 2h 30m",
+				"save": "Simpan",
+				"title": "Estimasi waktu",
+				"updateError": "Gagal memperbarui estimasi waktu tugas",
+				"updateSuccess": "Estimasi waktu tugas berhasil diperbarui"
 			}
 		},
 		"backlog": {
@@ -3766,7 +3784,9 @@
 			"priorityPlaceholder": "Atur prioritas…",
 			"assigneePlaceholder": "Tugaskan ke…",
 			"labelPlaceholder": "Tambah label…",
-			"columnPlaceholder": "Pindahkan ke kolom…"
+			"columnPlaceholder": "Pindahkan ke kolom…",
+			"setTimeEstimate": "Atur Estimasi Waktu",
+			"updateTimeEstimateError": "Gagal memperbarui estimasi waktu"
 		},
 		"editor": {
 			"table": {
@@ -3910,6 +3930,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Estimasi waktu"
 		}
 	},
 	"invitations": {

@@ -34,6 +34,7 @@ type Task = {
   startDate: string | null;
   dueDate: string | null;
   recurrence?: TaskRecurrence | null;
+  timeEstimate?: number | null;
   position: number | null;
   createdAt: string;
   updatedAt?: string;

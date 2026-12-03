@@ -153,7 +153,9 @@
 					"orchid": "Orquídea",
 					"sky": "Céu"
 				},
-				"statusLoadError": "Não foi possível carregar os status dos projetos."
+				"statusLoadError": "Não foi possível carregar os status dos projetos.",
+				"setTimeEstimate": "Definir",
+				"timeEstimate": "Estimativa de tempo"
 			}
 		},
 		"plugins": {
@@ -781,7 +783,9 @@
 			"priority": "Prioridade",
 			"projectBackgrounds": "Fundos dos projetos",
 			"projectBackgroundsDescription": "Mostrar a imagem que um projeto define atrás do quadro.",
-			"advancedTitle": "Avançado"
+			"advancedTitle": "Avançado",
+			"timeEstimates": "Estimativas de tempo",
+			"timeEstimatesDescription": "Mostrar estimativas de tempo nas tarefas"
 		},
 		"managedProfile": {
 			"note": "Gerenciado pela sua organização.",
@@ -1413,7 +1417,8 @@
 				"taskDueDateChanged": "Data de vencimento alterada",
 				"taskAssigneeChanged": "Responsável alterado",
 				"taskUnassigned": "Tarefa sem responsável",
-				"dueDateReminder": "Lembrete de vencimento"
+				"dueDateReminder": "Lembrete de vencimento",
+				"taskTimeEstimateChanged": "Estimativa de tempo alterada"
 			},
 			"reminderLeadTimeLabel": "Horas antes do vencimento de uma tarefa",
 			"connect": "Conectar webhook",
@@ -3397,7 +3402,10 @@
 			"importedBy": "Importado por {{name}}",
 			"commentedOnForge": "comentou no {{forge}}"
 		},
-		"movedFromOtherProject": "moveu a tarefa de outro projeto para \"{{to}}\""
+		"movedFromOtherProject": "moveu a tarefa de outro projeto para \"{{to}}\"",
+		"changedTimeEstimate": "mudou a estimativa de tempo de {{from}} para {{to}}",
+		"clearedTimeEstimate": "limpou a estimativa de tempo",
+		"setTimeEstimate": "definiu a estimativa de tempo para {{estimate}}"
 	},
 	"tasks": {
 		"dateFilter": {
@@ -3615,7 +3623,9 @@
 			"startDate": "Data de início",
 			"noDate": "Sem data",
 			"dates": "Datas",
-			"project": "Projeto"
+			"project": "Projeto",
+			"noEstimate": "Sem estimativa",
+			"timeEstimate": "Estimativa de tempo"
 		},
 		"move": {
 			"title": "Mover tarefa",
@@ -3702,6 +3712,14 @@
 					"years_one": "ano",
 					"years_other": "anos"
 				}
+			},
+			"timeEstimate": {
+				"invalid": "Use um formato como 2h 30m, 90m ou 1.5h.",
+				"placeholder": "ex.: 2h 30m",
+				"save": "Salvar",
+				"title": "Estimativa de tempo",
+				"updateError": "Falha ao atualizar a estimativa de tempo da tarefa",
+				"updateSuccess": "Estimativa de tempo da tarefa atualizada com sucesso"
 			}
 		},
 		"backlog": {
@@ -3888,7 +3906,9 @@
 			"priorityPlaceholder": "Definir prioridade…",
 			"assigneePlaceholder": "Atribuir a…",
 			"labelPlaceholder": "Adicionar etiqueta…",
-			"columnPlaceholder": "Mover para a coluna…"
+			"columnPlaceholder": "Mover para a coluna…",
+			"setTimeEstimate": "Definir estimativa de tempo",
+			"updateTimeEstimateError": "Falha ao atualizar a estimativa de tempo"
 		},
 		"editor": {
 			"table": {
@@ -4054,6 +4074,9 @@
 			"none": "No milestone",
 			"placeholder": "Set milestone...",
 			"updateError": "Failed to update task milestone"
+		},
+		"timeEstimate": {
+			"label": "Estimativa de tempo"
 		}
 	},
 	"invitations": {

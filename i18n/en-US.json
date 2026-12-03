@@ -153,7 +153,9 @@
 					"sky": "Sky",
 					"lagoon": "Lagoon",
 					"orchid": "Orchid"
-				}
+				},
+				"timeEstimate": "Time estimate",
+				"setTimeEstimate": "Set"
 			}
 		},
 		"plugins": {
@@ -1203,7 +1205,9 @@
 			"priority": "Priority",
 			"projectBackgrounds": "Project backgrounds",
 			"projectBackgroundsDescription": "Show the image a project sets behind its board.",
-			"advancedTitle": "Advanced"
+			"advancedTitle": "Advanced",
+			"timeEstimates": "Time Estimates",
+			"timeEstimatesDescription": "Show time estimates on tasks"
 		},
 		"managedProfile": {
 			"note": "Managed by your organization.",
@@ -2300,7 +2304,8 @@
 				"taskDueDateChanged": "Due date changed",
 				"taskAssigneeChanged": "Assignee changed",
 				"taskUnassigned": "Task unassigned",
-				"dueDateReminder": "Due date reminder"
+				"dueDateReminder": "Due date reminder",
+				"taskTimeEstimateChanged": "Time estimate changed"
 			},
 			"reminderLeadTimeLabel": "Hours before a task is due",
 			"connect": "Connect webhook",
@@ -3343,7 +3348,10 @@
 			},
 			"importedFrom": "Imported from {{source}}",
 			"importedBy": "Imported by {{name}}"
-		}
+		},
+		"clearedTimeEstimate": "cleared the time estimate",
+		"setTimeEstimate": "set time estimate to {{estimate}}",
+		"changedTimeEstimate": "changed time estimate from {{from}} to {{to}}"
 	},
 	"tasks": {
 		"checklistProgress": "{{completed}} of {{total}} checklist items completed",
@@ -3548,7 +3556,9 @@
 			"startDate": "Start date",
 			"noDate": "No date",
 			"dates": "Dates",
-			"project": "Project"
+			"project": "Project",
+			"timeEstimate": "Time estimate",
+			"noEstimate": "No estimate"
 		},
 		"move": {
 			"title": "Move task",
@@ -3631,6 +3641,14 @@
 					"orchid": "Orchid"
 				},
 				"editLabels": "Edit labels"
+			},
+			"timeEstimate": {
+				"title": "Time estimate",
+				"placeholder": "e.g. 2h 30m",
+				"save": "Save",
+				"invalid": "Use a format like 2h 30m, 90m, or 1.5h.",
+				"updateSuccess": "Task time estimate updated successfully",
+				"updateError": "Failed to update task time estimate"
 			}
 		},
 		"backlog": {
@@ -3841,7 +3859,9 @@
 			"priorityPlaceholder": "Set priority…",
 			"assigneePlaceholder": "Assign to…",
 			"labelPlaceholder": "Add label…",
-			"columnPlaceholder": "Move to column…"
+			"columnPlaceholder": "Move to column…",
+			"setTimeEstimate": "Set Time Estimate",
+			"updateTimeEstimateError": "Failed to update time estimate"
 		},
 		"editor": {
 			"table": {
@@ -3982,6 +4002,9 @@
 			"closed": "Closed",
 			"updateError": "Failed to update task milestone",
 			"createError": "Failed to create milestone"
+		},
+		"timeEstimate": {
+			"label": "Time estimate"
 		}
 	},
 	"invitations": {

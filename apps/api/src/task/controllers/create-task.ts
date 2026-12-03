@@ -59,6 +59,7 @@ async function createTask({
   status,
   startDate,
   dueDate,
+  timeEstimate,
   description,
   priority,
   recurrence,
@@ -72,6 +73,7 @@ async function createTask({
   status: string;
   startDate?: Date;
   dueDate?: Date;
+  timeEstimate?: number;
   description?: string;
   priority?: string;
   recurrence?: TaskRecurrence;
@@ -179,6 +181,7 @@ async function createTask({
         columnId: column?.id ?? null,
         startDate: startDate || null,
         dueDate: dueDate || null,
+        timeEstimate: timeEstimate || null,
         description: description || "",
         priority: resolvedPriority,
         recurrence: recurrence ?? null,

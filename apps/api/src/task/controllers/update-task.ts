@@ -27,6 +27,7 @@ async function updateTask(
   position: number,
   userId?: string,
   currentUserId?: string,
+  timeEstimate?: number,
 ) {
   assertTaskPosition(position);
 
@@ -41,6 +42,7 @@ async function updateTask(
         description === undefined ? sql<null>`null` : taskTable.description,
       status: taskTable.status,
       position: taskTable.position,
+      timeEstimate: taskTable.timeEstimate,
       projectId: taskTable.projectId,
     })
     .from(taskTable)
@@ -92,6 +94,7 @@ async function updateTask(
         status: taskTable.status,
         columnId: taskTable.columnId,
         position: taskTable.position,
+        timeEstimate: taskTable.timeEstimate,
         projectId: taskTable.projectId,
       })
       .from(taskTable)
@@ -115,6 +118,11 @@ async function updateTask(
         columnId,
         startDate: startDate || null,
         dueDate: dueDate || null,
+        // Omitted keeps the stored estimate (GitLab sync and other full updates
+        // don't carry it); null or 0 clears it.
+        ...(timeEstimate === undefined
+          ? {}
+          : { timeEstimate: timeEstimate || null }),
         projectId,
         description,
         priority,
@@ -153,6 +161,22 @@ async function updateTask(
     currentUserId,
     { workspaceId },
   );
+
+  // Only an explicitly provided estimate emits a change event.
+  if (timeEstimate !== undefined) {
+    const newTimeEstimate = timeEstimate || null;
+    if ((existingTask.timeEstimate ?? null) !== newTimeEstimate) {
+      await publishEvent("task.time_estimate_changed", {
+        taskId: updatedTask.id,
+        projectId: updatedTask.projectId,
+        userId: currentUserId,
+        oldTimeEstimate: existingTask.timeEstimate,
+        newTimeEstimate,
+        title: updatedTask.title,
+        type: "time_estimate_changed",
+      });
+    }
+  }
 
   await publishEvent("task.updated", {
     taskId: updatedTask.id,
